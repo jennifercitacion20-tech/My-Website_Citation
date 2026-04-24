@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contacts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="aboutme.html">About Me</a>
+        <a href="contacts.html">Contacts</a>
+        <a href="profile.html">Profile</a>
+    </div>
+</div>
+
+<div class="container">
+    <h1>Contact Me</h1>
+    <p style="margin-bottom:30px; max-width:500px;">
+        Have a project in mind, collaboration idea or just want to connect? Send me a message and I’ll get back to you as soon as possible.
+    </p>
+
+    <div style="display:flex; flex-wrap:wrap; gap:30px; justify-content:center; width:100%; max-width:900px;">
+
+        <form style="flex:1; min-width:280px; max-width:420px;">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="text" placeholder="Phone Number">
+
+            <select style="width:100%; padding:12px; margin:8px 0; border:none; border-radius:8px; background:#334155; color:white;">
+                <option>Select Address</option>
+                <option>Cagayan</option>
+                <option>Apayao</option>
+                <option>Ilocos</option>
+            </select>
+
+            <input type="text" placeholder="Subject">
+
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <div style="flex:1; min-width:260px; max-width:350px; text-align:left;">
+            <div class="card">
+                <h3 style="margin-bottom:10px;">Contact Information</h3>
+                <p>Email: Jennifer@email.com</p>
+                <p>Phone: +63 912 345 6789</p>
+                <p>Location: Bacsay, Dagupan, Apayao, Philippines</p>
+            </div>
+
+            <div class="card">
+                <h3 style="margin-bottom:10px;">Availability</h3>
+                <p>Monday - Friday</p>
+                <p>9:00 AM - 6:00 PM</p>
+            </div>
+
+            <div class="card">
+                <h3 style="margin-bottom:10px;">Connect</h3>
+                <p><a href="#" style="color:#38bdf8; text-decoration:none;">Facebook</a></p>
+                <p><a href="#" style="color:#38bdf8; text-decoration:none;">Instagram</a></p>
+                <p><a href="#" style="color:#38bdf8; text-decoration:none;">Tiktok</a></p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

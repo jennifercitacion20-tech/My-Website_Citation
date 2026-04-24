@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: white;
+    line-height: 1.6;
+}
+
+.navbar {
+  position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px 40px;
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+.submenu {
+    position: fixed;
+    top: 60px;
+    width: 100%;
+    background: #0ea5e9;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    z-index: 999;
+}
+
+.submenu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.submenu a:hover {
+    text-decoration: underline;
+}
+
+.section {
+    padding: 140px 8% 80px;
+    min-height: 100vh;
+}
+
+h2 {
+    color: #38bdf8;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.updates-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.updates-text {
+    flex: 1 1 400px;
+}
+
+.updates-image {
+    flex: 1 1 300px;
+    text-align: center;
+}
+
+.updates-image img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+}
+
+#birthday {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.calendar {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+    margin-top: 20px;
+}
+
+.calendar table {
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+.calendar th,
+.calendar td {
+    padding: 10px;
+}
+
+.birthday {
+    background: #38bdf8;
+    border-radius: 50%;
+    color: black;
+    font-weight: bold;
+}
+
+.carousel {
+    position: relative;
+    max-width: 500px;
+    width: 100%;
+    margin: auto;
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.carousel-item {
+    display: none;
+}
+
+.carousel-item.active {
+    display: block;
+}
+
+.carousel-item img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.carousel-buttons {
+    margin-top: 15px;
+}
+
+.carousel-buttons button {
+    padding: 8px 15px;
+    border: none;
+    background: #38bdf8;
+    cursor: pointer;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.carousel-buttons button:hover {
+    background: #0ea5e9;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.skill-card {
+    background: #1e293b;
+    width: 220px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    background: #334155;
+}
+
+.skill-card img {
+    width: 60px;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+
+    .section {
+        padding: 160px 5% 60px;
+    }
+
+    .updates-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .updates-text {
+        flex: 1 1 100%;
+    }
+
+    .updates-image {
+        flex: 1 1 100%;
+    }
+
+    .skill-card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="aboutme.html">About Me</a>
+        <a href="contacts.html">Contacts</a>
+        <a href="profile.html">Profile</a>
+    </div>
+</div>
+
+<div class="submenu">
+    <a href="#updates">Latest Updates</a>
+    <a href="#birthday">Birthday</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+</div>
+
+<div id="updates" class="section">
+    <h2>Latest Updates</h2>
+    <div class="updates-container">
+        <div class="updates-text" style="text-align: justify;">
+            <p>I am a 21-year-old second-year Bachelor of Science in Information Technology student at Apayao State College. I am passionate about technology and continuously improving my skills in web development and programming. As an ROTC officer, I value discipline, leadership and responsibility, which help me grow both academically and personally. I strive to balance my studies and leadership duties while preparing myself for a successful career in the IT industry. I am motivated to keep learning and to become a professional who can make a positive impact in the future.</p>
+        </div>
+        <div class="updates-image">
+            <img src="pic1.jpg" alt="Latest Update">
+        </div>
+    </div>
+</div>
+
+<div id="birthday" class="section">
+    <h2>Birthday - February 25, 2005</h2>
+    <div class="calendar">
+        <table>
+            <tr>
+                <th>Sun</th><th>Mon</th><th>Tue</th><th>Wed</th>
+                <th>Thu</th><th>Fri</th><th>Sat</th>
+            </tr>
+            <tr>
+                <td></td><td></td><td></td><td></td>
+                <td></td><td></td><td>1</td>
+            </tr>
+            <tr>
+                <td>2</td><td>3</td><td>4</td><td>5</td>
+                <td>6</td><td>7</td><td>8</td>
+            </tr>
+            <tr>
+                <td>9</td><td>10</td><td>11</td><td>12</td>
+                <td>13</td><td>14</td><td>15</td>
+            </tr>
+            <tr>
+                <td>16</td><td>17</td><td>18</td><td>19</td>
+                <td>20</td><td>21</td><td>22</td>
+            </tr>
+            <tr>
+                <td>23</td><td>24</td><td class="birthday">25</td>
+                <td>26</td><td>27</td><td>28</td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+<div id="education" class="section">
+    <h2>Educational Background</h2>
+    <div class="carousel">
+        
+        <div class="carousel-item active">
+            <h3>Elementary School</h3>
+            <a href="Elem.html" target="_blank">
+                <img src="Elem.jpg" alt="">
+            </a>
+            <p>Palungcada Elementary School</p>
+        </div>
+
+        <div class="carousel-item">
+            <h3>High School</h3>
+            <a href="sec.html" target="_blank">
+                <img src="sec.jpg" alt="">
+            </a>
+            <p>Bacsay National High School</p>
+        </div>
+
+        <div class="carousel-item">
+            <h3>College</h3>
+            <a href="college.html" target="_blank">
+                <img src="college.jpg" alt="">
+            </a>
+            <p>Apayao State College</p>
+        </div>
+
+        <div class="carousel-buttons">
+            <button onclick="prevSlide()">Prev</button>
+            <button onclick="nextSlide()">Next</button>
+        </div>
+
+    </div>
+</div>
+
+<div id="skills" class="section">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+        <div class="skill-card">
+            <img src="com.jpg" alt="">
+            <h4>Communication Skill</h4>
+            <p>The ability to clearly share ideas, thoughts and information with others through speaking, writing or body language.</p>
+        </div>
+        <div class="skill-card">
+            <img src="leadership.jpg" alt="">
+            <h4>Leadership</h4>
+            <p>The ability to guide, motivate and support others to achieve a common goal.</p>
+        </div>
+        <div class="skill-card">
+            <img src="photography.jpg" alt="">
+            <h4>Photography</h4>
+            <p>The skill of taking pictures using a camera to capture moments, people or scenes.</p>
+        </div>
+        <div class="skill-card">
+            <img src="Disc.jpg" alt="">
+            <h4>Discipline</h4>
+            <p>The ability to stay focused, follow rules and control your actions to achieve goals.</p>
+        </div>
+        <div class="skill-card">
+            <img src="web.jpg" alt="">
+            <h4>Web Design</h4>
+            <p>The skill of creating and organizing the look and layout of websites.</p>
+        </div>
+    </div>
+</div>
+
+<script>
+let currentSlide = 0;
+const slides = document.querySelectorAll(".carousel-item");
+
+function showSlide(index) {
+    slides.forEach(slide => slide.classList.remove("active"));
+    slides[index].classList.add("active");
+}
+
+function nextSlide() {
+    currentSlide = (currentSlide + 1) % slides.length;
+    showSlide(currentSlide);
+}
+
+function prevSlide() {
+    currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+    showSlide(currentSlide);
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Profile</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.profile-section{
+display:flex;
+flex-direction:column;
+align-items:center;
+text-align:center;
+margin-top:40px;
+}
+
+.profile-img{
+width:180px;
+height:180px;
+object-fit:cover;
+border-radius:50%;
+margin-bottom:20px;
+}
+
+.profile-description{
+max-width:750px;
+line-height:1.7;
+}
+
+.skills-wrapper{
+display:flex;
+flex-wrap:wrap;
+gap:30px;
+justify-content:center;
+margin-top:40px;
+}
+
+.skill-card{
+width:280px;
+text-align:center;
+}
+
+.skill-card img{
+width:100%;
+height:160px;
+object-fit:cover;
+border-radius:8px;
+margin-bottom:15px;
+}
+
+.section-title{
+margin-top:70px;
+margin-bottom:20px;
+text-align:center;
+}
+
+.contact-wrapper{
+display:flex;
+justify-content:center;
+margin-top:30px;
+margin-bottom:80px;
+}
+
+.contact-form{
+width:100%;
+max-width:600px;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+padding:12px;
+border-radius:8px;
+border:none;
+background:#334155;
+color:white;
+}
+
+.contact-form textarea{
+resize:none;
+}
+
+.contact-form button{
+padding:12px;
+border:none;
+border-radius:8px;
+background:#38bdf8;
+color:white;
+cursor:pointer;
+}
+
+.contact-form button:hover{
+opacity:0.9;
+}
+</style>
+</head>
+<body>
+
+<div class="navbar">
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="aboutme.html">About Me</a>
+<a href="contacts.html">Contacts</a>
+<a href="profile.html">Profile</a>
+</div>
+</div>
+
+<div class="container">
+
+<div class="profile-section">
+<img src="pic1.jpg" class="profile-img">
+<h1>Citation, Jennifer D.</h1>
+<p class="profile-description">
+I am an aspiring IT professional passionate about developing modern, responsive and user-friendly web experiences. 
+I continuously strive to improve my technical skills while creating meaningful and functional digital solutions.
+</p>
+</div>
+
+<h1 class="section-title">My Skills</h1>
+
+<div class="skills-wrapper">
+
+<div class="card skill-card">
+<img src="com.jpg">
+<h3>Communication Skill</h3>
+<p>The ability to clearly share ideas, thoughts and information with others through speaking, writing or body language.</p>
+</div>
+
+<div class="card skill-card">
+<img src="leadership.jpg">
+<h3>Leadership</h3>
+<p>The ability to guide, motivate and support others to achieve a common goal.</p>
+</div>
+
+<div class="card skill-card">
+<img src="photography.jpg">
+<h3>Photography</h3>
+<p>The skill of taking pictures using a camera to capture moments, people or scenes.</p>
+</div>
+
+<div class="card skill-card">
+<img src="Disc.jpg">
+<h3>Discipline</h3>
+<p>The ability to stay focused, follow rules and control your actions to achieve goals.</p>
+</div>
+
+<div class="card skill-card">
+<img src="web.jpg">
+<h3>Web Design</h3>
+<p>The skill of creating and organizing the look and layout of websites.</p>
+</div>
+
+</div>
+
+<h1 class="section-title">Contact Me</h1>
+
+<div class="contact-wrapper">
+<form class="card contact-form">
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email Address" required>
+<input type="text" placeholder="Subject">
+<textarea rows="5" placeholder="Your Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+</div>
+
+</div>
+
+</body>
+</html>
